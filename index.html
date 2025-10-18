@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda de productos deportivos de alta calidad">
+    <title>SportZone - Tu Tienda Deportiva</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="bi bi-lightning-charge-fill"></i> SportZone</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#categorias">Categorías</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="d-flex ms-3">
+                    <a href="#" class="nav-link"><i class="bi bi-search"></i></a>
+                    <a href="#" class="nav-link"><i class="bi bi-cart3"></i></a>
+                    <a href="#" class="nav-link"><i class="bi bi-person"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <h1>Impulsa Tu Rendimiento</h1>
+                    <p>Descubre la mejor colección de equipamiento deportivo de alta calidad. Todo lo que necesitas para alcanzar tus metas.</p>
+                    <div class="mt-4">
+                        <button class="btn btn-primary-custom btn-custom me-3">Explorar Productos</button>
+                        <button class="btn btn-outline-custom btn-custom">Ver Ofertas</button>
+                    </div>
+                    <div class="mt-5">
+                        <i class="bi bi-check-circle-fill text-white me-2"></i> Envío Gratis en pedidos +$50
+                        <i class="bi bi-check-circle-fill text-white ms-4 me-2"></i> Garantía de 30 días
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="productos" class="products-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Productos Destacados</h2>
+                <p class="lead text-muted">Equipamiento premium para deportistas exigentes</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-3">
+                    <article class="card product-card">
+                        <div class="position-relative overflow-hidden">
+                            <span class="product-badge">NUEVO</span>
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Zapatillas deportivas" class="product-img">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Zapatillas Pro Run</h3>
+                            <div class="rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <span class="text-muted ms-2">(245)</span>
+                            </div>
+                            <div class="product-price">$129.99</div>
+                            <button class="btn btn-dark w-100 rounded-pill">Agregar al Carrito</button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="card product-card">
+                        <div class="position-relative overflow-hidden">
+                            <span class="product-badge">-20%</span>
+                            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500" alt="Mancuernas" class="product-img">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Set de Mancuernas</h3>
+                            <div class="rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span class="text-muted ms-2">(312)</span>
+                            </div>
+                            <div class="product-price">$89.99</div>
+                            <button class="btn btn-dark w-100 rounded-pill">Agregar al Carrito</button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="card product-card">
+                        <div class="position-relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1556906781-9a412961c28c?w=500" alt="Ropa deportiva" class="product-img">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Conjunto Deportivo</h3>
+                            <div class="rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <span class="text-muted ms-2">(189)</span>
+                            </div>
+                            <div class="product-price">$64.99</div>
+                            <button class="btn btn-dark w-100 rounded-pill">Agregar al Carrito</button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="card product-card">
+                        <div class="position-relative overflow-hidden">
+                            <span class="product-badge">TOP</span>
+                            <img src="https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=500" alt="Balón de fútbol" class="product-img">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Balón Profesional</h3>
+                            <div class="rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span class="text-muted ms-2">(428)</span>
+                            </div>
+                            <div class="product-price">$49.99</div>
+                            <button class="btn btn-dark w-100 rounded-pill">Agregar al Carrito</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categorias" class="categories-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Explora Categorías</h2>
+                <p class="lead text-muted">Encuentra todo lo que necesitas para tu deporte favorito</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600" alt="Running" class="category-img">
+                        <div class="category-overlay">
+                            <h3 class="category-title">Running</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600" alt="Gym" class="category-img">
+                        <div class="category-overlay">
+                            <h3 class="category-title">Gimnasio</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600" alt="Yoga" class="category-img">
+                        <div class="category-overlay">
+                            <h3 class="category-title">Yoga</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios" class="testimonials-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white">Lo Que Dicen Nuestros Clientes</h2>
+                <p class="lead text-white">Miles de deportistas confían en nosotros</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Excelente calidad en todos los productos. Las zapatillas que compré superaron mis expectativas. ¡Totalmente recomendado!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/150?img=33" alt="María García" class="author-img">
+                            <div>
+                                <div class="author-name">María García</div>
+                                <div class="author-role">Corredora Profesional</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Mejor tienda deportiva online. Envío rápido, productos originales y excelente atención al cliente. Volveré a comprar sin duda."</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="Carlos Ruiz" class="author-img">
+                            <div>
+                                <div class="author-name">Carlos Ruiz</div>
+                                <div class="author-role">Entrenador Personal</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">"Encontré todo lo que necesitaba para mi gimnasio casero. Precios competitivos y productos de primera calidad. ¡5 estrellas!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/150?img=45" alt="Ana López" class="author-img">
+                            <div>
+                                <div class="author-name">Ana López</div>
+                                <div class="author-role">Instructora de Yoga</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="contacto" class="newsletter-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4">Únete a Nuestra Comunidad</h2>
+                    <p class="lead mb-4">Recibe ofertas exclusivas, lanzamientos de productos y consejos deportivos</p>
+                    <form class="d-flex flex-column flex-md-row gap-3 justify-content-center">
+                        <input type="email" class="form-control newsletter-input flex-grow-1" placeholder="Tu correo electrónico" required>
+                        <button type="submit" class="newsletter-btn">Suscribirse</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="mb-3"><i class="bi bi-lightning-charge-fill"></i> SportZone</h3>
+                    <p class="text-muted">Tu tienda de confianza para equipamiento deportivo de alta calidad.</p>
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-3">Comprar</h5>
+                    <div class="footer-links">
+                        <a href="#">Productos</a>
+                        <a href="#">Ofertas</a>
+                        <a href="#">Novedades</a>
+                        <a href="#">Marcas</a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-3">Ayuda</h5>
+                    <div class="footer-links">
+                        <a href="#">Contacto</a>
+                        <a href="#">Envíos</a>
+                        <a href="#">Devoluciones</a>
+                        <a href="#">FAQ</a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-3">Empresa</h5>
+                    <div class="footer-links">
+                        <a href="#">Sobre Nosotros</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Carreras</a>
+                        <a href="#">Prensa</a>
+                    </div> 
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-3">Legal</h5>
+                    <div class="footer-links">
+                        <a href="#">Privacidad</a>
+                        <a href="#">Términos</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: rgba(255,255,255,0.1);">
+            <div class="text-center text-muted">
+                <p>&copy; 2025 SportZone. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+Como crear un prompt
+
+Reglas básicas para crear un prompt.
+
+- la calidad de la respuesta dependera de la calidad de la pregunta (de los prompt)
+
+- ¿Qué es prompt? 
+    un cunjunto de palabras que activan la generación de contenido o acciones a través de un aplicativo de IA
+
+- 6 Ingredientes para un buen prompt
+    1-tarea
+    2-contexto
+    3-ejemplo
+    4-persona
+    5-formato
+    6-tono
+
